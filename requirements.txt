@@ -1,0 +1,25 @@
+# Core ML / Hugging Face
+torch>=2.2.0
+transformers>=4.45.0
+datasets>=2.20.0
+accelerate>=0.34.0
+peft>=0.12.0
+trl>=0.12.0
+bitsandbytes>=0.43.0
+
+# Data / utils
+sentencepiece>=0.2.0
+protobuf>=4.25.0
+safetensors>=0.4.0
+einops>=0.8.0
+
+# Logging / plots
+matplotlib>=3.8.0
+tqdm>=4.66.0
+
+# Deployment
+gradio>=4.44.0
+
+# Optional: OpenAI-compatible client (Ollama inference)
+openai>=1.40.0
+hf_transfer>=0.1.0
